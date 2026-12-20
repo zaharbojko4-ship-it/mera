@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MBM",
+    "BEB",
+    "MBM"
+  ],
+  "key": {
+    "M": { "item": "minecraft:magma_cream" },
+    "B": { "item": "minecraft:blaze_rod" },
+    "E": { "item": "minecraft:enchanted_golden_apple" }
+  },
+  "result": {
+    "id": "meramera:mera_mera_no_mi",
+    "count": 1
+  }
+}

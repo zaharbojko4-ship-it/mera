@@ -1,0 +1,23 @@
+{
+  "item.meramera.mera_mera_no_mi": "Mera Mera no Mi",
+  "item.meramera.mera_mera_no_mi.tooltip.1": "The Flame-Flame Fruit - a Logia-type Devil Fruit.",
+  "item.meramera.mera_mera_no_mi.tooltip.2": "Grants Hiken, flame form, and immunity to fire and lava.",
+  "item.meramera.mera_mera_no_mi.tooltip.3": "But the sea rejects its eater: water makes you weak.",
+  "itemGroup.meramera": "Mera Mera no Mi",
+
+  "key.categories.meramera": "Mera Mera no Mi",
+  "key.meramera.hiken": "Hiken (Fire Fist)",
+  "key.meramera.flame_form": "Toggle flame form (flight)",
+
+  "message.meramera.power_granted": "You ate the Mera Mera no Mi! Press %s for Hiken and %s for flame form.",
+  "message.meramera.already_has_power": "Your body already holds a Devil Fruit's power.",
+  "message.meramera.no_power": "You have not eaten the Mera Mera no Mi.",
+  "message.meramera.water_weakness": "Water drains your strength - you cannot use the flames!",
+  "message.meramera.cooldown": "Hiken is recharging: %s s",
+  "message.meramera.flame_on": "Flame form: ON",
+  "message.meramera.flame_off": "Flame form: OFF",
+  "message.meramera.out_of_food": "You are too hungry to keep your flame form.",
+
+  "commands.meramera.grant": "Granted the Mera Mera no Mi power to %s player(s)",
+  "commands.meramera.revoke": "Took the Mera Mera no Mi power from %s player(s)"
+}

@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "meramera"
+version = "1.0.0"
+displayName = "Mera Mera no Mi"
+authors = "Fan project"
+description = '''
+Fan-made mod: the Flame-Flame Fruit (Mera Mera no Mi).
+Eat it to get Hiken (Fire Fist), a flying flame form, immunity to fire and lava - and a weakness to water.
+'''
+
+[[dependencies.meramera]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.meramera]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,23 @@
+{
+  "item.meramera.mera_mera_no_mi": "Мера Мера но Мі",
+  "item.meramera.mera_mera_no_mi.tooltip.1": "Вогняний фрукт — Диявольський фрукт типу «Логія».",
+  "item.meramera.mera_mera_no_mi.tooltip.2": "Дає Хіхен, вогняну форму та імунітет до вогню й лави.",
+  "item.meramera.mera_mera_no_mi.tooltip.3": "Але море відкидає того, хто його з'їв: вода позбавляє сил.",
+  "itemGroup.meramera": "Мера Мера но Мі",
+
+  "key.categories.meramera": "Мера Мера но Мі",
+  "key.meramera.hiken": "Хіхен (Вогняний кулак)",
+  "key.meramera.flame_form": "Вогняна форма (політ)",
+
+  "message.meramera.power_granted": "Ти з'їв Мера Мера но Мі! Натисни %s для Хіхен і %s для вогняної форми.",
+  "message.meramera.already_has_power": "Твоє тіло вже містить силу Диявольського фрукта.",
+  "message.meramera.no_power": "Ти не їв Мера Мера но Мі.",
+  "message.meramera.water_weakness": "Вода забирає сили — полум'я не слухається!",
+  "message.meramera.cooldown": "Хіхен перезаряджається: %s с",
+  "message.meramera.flame_on": "Вогняна форма: УВІМК.",
+  "message.meramera.flame_off": "Вогняна форма: ВИМК.",
+  "message.meramera.out_of_food": "Ти надто голодний, щоб тримати вогняну форму.",
+
+  "commands.meramera.grant": "Силу Мера Мера но Мі видано гравцям: %s",
+  "commands.meramera.revoke": "Силу Мера Мера но Мі забрано у гравців: %s"
+}
